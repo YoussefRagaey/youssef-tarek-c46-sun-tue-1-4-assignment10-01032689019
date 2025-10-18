@@ -1,0 +1,24 @@
+:root {
+  --bgcolor: rgb(36, 54, 64);
+}
+body ,.signup{
+  background-color: var(--bgcolor);
+  font-family: sans-serif;
+}
+.signup{
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.signup p a:hover{
+    text-decoration: underline !important;
+}
+::placeholder{
+    color: gray !important;
+}
+.btn:hover {
+    color: white;
+}
+.form-control:focus{
+  box-shadow: none !important;
+  border-color: #80bdff !important;
+}

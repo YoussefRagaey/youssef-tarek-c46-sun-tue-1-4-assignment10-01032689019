@@ -1,0 +1,18 @@
+:root {
+  --bgcolor: rgb(36, 54, 64);
+}
+body,
+.login {
+  background-color: var(--bgcolor);
+  font-family: sans-serif;
+  height: 100vh;
+}
+.login p a:hover {
+  text-decoration: underline !important;
+}
+::placeholder {
+  color: gray !important;
+}
+.btn:hover {
+  color: white;
+}
